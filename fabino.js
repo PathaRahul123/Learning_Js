@@ -1,0 +1,12 @@
+let n = 10;
+let sum = 0;
+let a = 0;
+let b =1;
+for(let  i =1;i<=n;i++)
+{
+    console.log(a);
+    sum = a+b;
+     a =b;
+     b = sum;
+     
+}
